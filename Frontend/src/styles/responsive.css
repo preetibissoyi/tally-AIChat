@@ -1,0 +1,147 @@
+@media (max-height: 640px) {
+  .welcome {
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+
+  .welcome h1 {
+    font-size: 36px;
+  }
+
+  .suggestions {
+    margin-top: 16px;
+  }
+
+  .auth-screen {
+    padding: 16px;
+  }
+
+  .auth-card {
+    padding: 20px 18px 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .welcome,
+  .messages,
+  .composer,
+  .disclaimer,
+  .camera-panel {
+    width: min(680px, calc(100% - 32px));
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    height: 56px;
+    padding: 0 12px;
+  }
+
+  .model-label {
+    display: none;
+  }
+
+  .conversation {
+    width: 100%;
+    padding: 4px 0 8px;
+  }
+
+  .welcome,
+  .messages,
+  .composer,
+  .disclaimer,
+  .camera-panel {
+    width: min(680px, calc(100% - 28px));
+  }
+
+  .welcome h1 {
+    font-size: 38px;
+  }
+
+  .suggestions {
+    gap: 6px;
+  }
+
+  .messages {
+    gap: 22px;
+  }
+
+  .message-content table {
+    min-width: 520px;
+    font-size: 13px;
+  }
+
+  .message-content th,
+  .message-content td {
+    padding: 9px 10px;
+  }
+
+  .message-row {
+    gap: 8px;
+  }
+
+  .message-avatar {
+    width: 28px;
+    height: 28px;
+  }
+
+  .message-content {
+    max-width: min(88%, 100%);
+    font-size: 15px;
+  }
+
+  .message-row.assistant .message-content {
+    max-width: calc(100% - 36px);
+  }
+
+  .composer {
+    padding: 10px 10px 8px;
+    border-radius: 22px;
+  }
+
+  .composer textarea {
+    font-size: 16px;
+  }
+
+  .composer-preview {
+    max-width: 180px;
+  }
+
+  .disclaimer {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 380px) {
+  .welcome,
+  .messages,
+  .composer,
+  .disclaimer,
+  .camera-panel {
+    width: calc(100% - 16px);
+  }
+
+  .welcome h1 {
+    font-size: 28px;
+  }
+
+  .composer-preview {
+    max-width: 150px;
+    padding-right: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
